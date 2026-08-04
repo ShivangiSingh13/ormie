@@ -1,4 +1,4 @@
-# 💬 Orum
+# 💬 Forum
 
 **A full-stack community forum platform** where users can create posts, participate in discussions, follow other users, send messages, and interact with content through likes, comments, and notifications.
 
